@@ -1,0 +1,25 @@
+﻿# PyCharm / JetBrains IDE
+.idea/
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Office/PowerPoint lock files
+~$*.pptx
+~$*.xlsx
+~$*.csv
